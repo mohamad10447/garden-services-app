@@ -1,0 +1,132 @@
+/* CSS/Notification.css */
+.notification {
+    position: fixed;
+    /* top: 140px; */
+    bottom: 70px;
+    
+    left: 10px;
+    padding: 6px 12px;
+    border-radius: 8px;
+    color: white;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 320px;
+    animation: slideIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    backdrop-filter: blur(4px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transform: translateX(120%);
+    opacity: 0;
+    transition: all 0.3s ease;
+    height: 50px;
+  }
+  
+  .notification.success {
+    background: linear-gradient(135deg, rgba(76, 175, 80, 0.95), rgba(56, 142, 60, 0.95));
+  }
+  
+  .notification.error {
+    background: linear-gradient(135deg, rgba(244, 67, 54, 0.95), rgba(198, 40, 40, 0.95));
+  }
+  
+  .notification.warning {
+    background: linear-gradient(135deg, rgba(255, 193, 7, 0.95), rgba(255, 152, 0, 0.95));
+    color: #333;
+  }
+  
+  .notification.info {
+    background: linear-gradient(135deg, rgba(33, 150, 243, 0.95), rgba(21, 101, 192, 0.95));
+  }
+  
+  .notification-content {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  
+  .notification-icon {
+    font-size: 20px;
+    flex-shrink: 0;
+  }
+  
+  .close-btn {
+    background: none;
+    border: none;
+    color: inherit;
+    font-size: 16px;
+    cursor: pointer;
+    margin-left: 16px;
+    opacity: 0.7;
+    transition: opacity 0.2s ease;
+    flex-shrink: 0;
+    padding: 4px;
+    border-radius: 50%;
+  }
+  
+  .close-btn:hover {
+    opacity: 1;
+    background: rgba(255, 255, 255, 0.2);
+  }
+  
+  .progress-bar {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 3px;
+    background: rgba(255, 255, 255, 0.3);
+    width: 100%;
+    border-radius: 0 0 8px 8px;
+    overflow: hidden;
+  }
+  
+  .progress-bar::after {
+    content: '';
+    display: block;
+    height: 100%;
+    width: 100%;
+    background: white;
+    animation: progress 3s linear forwards;
+    transform-origin: left;
+  }
+  
+  @keyframes slideIn {
+    to {
+      transform: translateX(0);
+      opacity: 1;
+    }
+  }
+  
+  @keyframes slideOut {
+    to {
+      transform: translateX(120%);
+      opacity: 0;
+    }
+  }
+  
+  @keyframes progress {
+    from {
+      transform: scaleX(1);
+    }
+    to {
+      transform: scaleX(0);
+    }
+  }
+  
+  .notification.slide-out {
+    animation: slideOut 0.4s cubic-bezier(0.7, 0, 0.84, 0) forwards;
+  }
+  
+  /* Responsive adjustments */
+  @media (max-width: 480px) {
+    .notification {
+      max-width: calc(100% - 48px);
+      right: 12px;
+      left: 12px;
+      top: 12px;
+    }
+  }

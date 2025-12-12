@@ -1,0 +1,129 @@
+:root {
+    --forest-green: #228B22;
+    --olive-green: #6B8E23;
+    --emerald-green: #50C878;
+
+    --beige: #F5F5DC;
+    --sandy-brown: #F4A460;
+    --terracotta: #D2691E;
+
+    --sunflower-yellow: #FFD700;
+    --sky-blue: #87CEEB;
+    --soft-orange: #FFA07A;
+
+    --pure-white: #FFFFFF;
+    --light-gray: #D3D3D3;
+    --charcoal-gray: #333333;
+}
+
+.edit-product-container {
+    padding: 20px;
+    background-color: var(--beige);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 800px;
+    margin: 20px auto;
+}
+
+.edit-product-container h2 {
+    text-align: center;
+    color: var(--charcoal-gray);
+    margin-bottom: 20px;
+    font-size: 2rem;
+}
+
+.edit-product-form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.edit-product-form input,
+.edit-product-form textarea {
+    width: clamp(100px, 10vw, 230px);
+    padding: min(0.8rem, 10%);
+    border: 1px solid var(--light-gray);
+    border-radius: 6px;
+    font-size: clamp(.5rem, calc(1vw + 1rem), 1rem);
+    color: var(--charcoal-gray);
+    background-color: var(--beige);
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.edit-product-form input:focus,
+.edit-product-form textarea:focus {
+    border-color: var(--emerald-green);
+    outline: none;
+    box-shadow: 0 0 5px rgba(34, 139, 34, 0.5);
+}
+
+.edit-product-form textarea {
+    width: 100%;
+    resize: none;   
+}
+
+.image-preview {
+    text-align: center;
+    margin: 15px 0;
+}
+
+.image-preview img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.file-input {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.file-input input[type="file"] {
+    width: 520px;
+    padding: min(0.5rem, 10%);
+    background-color: var(--pure-white);
+    border: 1px dashed var(--olive-green);
+    text-align: center;
+    cursor: pointer;
+}
+
+.submit-button {
+    width: 400px;
+    padding: min(0.8rem, 10%);
+    background-color: var(--olive-green);
+    color: var(--pure-white);
+    border: none;
+    border-radius: 6px;
+    font-size: clamp(.5rem, calc(1vw + 1rem), 1rem);
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    margin-top: 1rem;
+}
+
+.submit-button:disabled {
+    background-color: var(--light-gray);
+    cursor: not-allowed;
+}
+
+.submit-button:hover:not(:disabled) {
+    background-color: var(--olive-green);
+}
+
+@media (max-width: 768px) {
+    .edit-product-container {
+        padding: 15px;
+    }
+
+    .edit-product-form input,
+    .edit-product-form textarea {
+        font-size: 0.9rem;
+    }
+
+    .submit-button {
+        font-size: 0.9rem;
+    }
+}

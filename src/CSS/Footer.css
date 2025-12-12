@@ -1,0 +1,160 @@
+:root {
+    
+    --forest-green: #228B22;
+    --olive-green: #6B8E23;
+    --emerald-green: #50C878;
+
+    --beige: #F5F5DC;
+    --sandy-brown: #F4A460;
+    --terracotta: #D2691E;
+
+    
+    --sunflower-yellow: #FFD700;
+    --sky-blue: #87CEEB;
+    --soft-orange: #FFA07A;
+
+    --pure-white: #FFFFFF;
+    --light-gray: #D3D3D3;
+    --charcoal-gray: #333333;
+}
+
+.footer {
+    background-color: var(--forest-green);
+    color: var(--pure-white);
+    padding: 20px;
+    text-align: center;
+    margin-top: auto;
+}
+
+.footer-content {
+    margin-bottom: 20px;
+}
+
+.footer-content h2 {
+    font-size: 24px;
+    margin-bottom: 0px;
+    color: var(--sunflower-yellow); 
+}
+
+.footer-content p {
+    font-size: 16px;
+    margin-bottom: 20px;
+    color: var(--pure-white); 
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.footer-links li {
+    margin: 0 15px;
+}
+
+.footer-links a {
+    color: var(--pure-white);
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: var(--sunflower-yellow);
+}
+
+/* Social Media Styling */
+.social-media {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 20px; 
+}
+
+.social-media a {
+    color: var(--pure-white);
+    text-decoration: none;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.social-media a:hover {
+    color: var(--sunflower-yellow);
+    transform: scale(1.2); 
+}
+
+.social-icon {
+    font-size: 24px; 
+}
+
+.footer-bottom {
+    border-top: 1px solid var(--light-gray);
+    padding-top: 10px;
+    font-size: 14px;
+}
+
+.footer-bottom p{
+    color: var(--pure-white);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .footer-content h2 {
+        font-size: 22px;
+    }
+
+    .footer-content p {
+        font-size: 14px;
+    }
+
+    .footer-links li {
+        margin: 0 10px;
+    }
+
+    .footer-links a {
+        font-size: 14px;
+    }
+
+    .social-icon {
+        font-size: 20px;
+    }
+
+    .footer-bottom {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer-content h2 {
+        font-size: 20px;
+    }
+
+    .footer-content p {
+        font-size: 12px;
+    }
+
+    .footer-links {
+        flex-direction: column;
+    }
+
+    .footer-links li {
+        margin: 5px 0;
+    }
+
+    .footer-links a {
+        font-size: 12px;
+    }
+
+    .social-media {
+        gap: 15px; 
+    }
+
+    .social-icon {
+        font-size: 18px; 
+    }
+
+    .footer-bottom {
+        font-size: 10px;
+    }
+}

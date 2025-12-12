@@ -1,0 +1,108 @@
+:root {
+    --forest-green: #228B22;
+    --olive-green: #6B8E23;
+    --emerald-green: #50C878;
+
+    --beige: #F5F5DC;
+    --sandy-brown: #F4A460;
+    --terracotta: #D2691E;
+
+    --sunflower-yellow: #FFD700;
+    --sky-blue: #87CEEB;
+    --soft-orange: #FFA07A;
+
+    --pure-white: #FFFFFF;
+    --light-gray: #D3D3D3;
+    --charcoal-gray: #333333;
+}
+
+.manage-users {
+    padding: 2rem;
+    background-color: var(--beige);
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+.manage-users h2 {
+    color: var(--forest-green);
+    text-align: center;
+    margin-bottom: 1.5rem;
+    font-size: 2rem;
+}
+
+.role-filter {
+    padding: min(.5rem, 10%) min(1rem, 10%);
+    outline: none;
+    border: 0;
+    border: 1px solid var(--terracotta);
+    font-size: clamp(.5rem, calc(1vw + 1rem), 1rem);
+    margin: 1rem 0;
+    border-radius: 10px;
+    width: 305px;
+}
+
+.role-filter option{
+    padding: min(.5rem, 10%) min(1rem, 10%);
+    font-size: clamp(.5rem, calc(1vw + 1rem), 1rem);
+    margin: .5rem 0;
+}
+
+.manage-users table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--pure-white);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.manage-users th,
+.manage-users td {
+    padding: 1rem;
+    text-align: left;
+}
+
+.manage-users th {
+    background-color: var(--olive-green);
+    color: var(--pure-white);
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.manage-users tr:nth-child(even) {
+    background-color: var(--light-gray);
+}
+
+.manage-users tr:hover {
+    background-color: var(--emerald-green);
+    color: var(--pure-white);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.manage-users td {
+    color: var(--charcoal-gray);
+    border-bottom: 1px solid var(--light-gray);
+}
+
+.manage-users .action-icons {
+    display: flex;
+    gap: 0.8rem;
+    align-items: center;
+}
+
+.manage-users .action-icons svg {
+    cursor: pointer;
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.manage-users .action-icons svg:hover {
+    transform: scale(1.2);
+}
+
+.manage-users .action-icons .edit-icon:hover {
+    color: var(--sky-blue);
+}
+
+.manage-users .action-icons .delete-icon:hover {
+    color: var(--soft-orange);
+}

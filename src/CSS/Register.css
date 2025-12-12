@@ -1,0 +1,180 @@
+/* From Uiverse.io by JohnnyCSilva */
+:root {
+    --forest-green: #228B22;
+    --olive-green: #6B8E23;
+    --emerald-green: #50C878;
+
+    --beige: #F5F5DC;
+    --sandy-brown: #F4A460;
+    --terracotta: #D2691E;
+
+    --sunflower-yellow: #FFD700;
+    --sky-blue: #87CEEB;
+    --soft-orange: #FFA07A;
+
+    --pure-white: #FFFFFF;
+    --light-gray: #D3D3D3;
+    --charcoal-gray: #333333;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: var(--beige);
+    padding: min(2rem, 8%);
+    width: 30%;
+    margin: 2rem auto;
+    border-radius: 20px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+::placeholder {
+    font-family: inherit;
+}
+
+.flex-column>label {
+    color: var(--charcoal-gray);
+    font-weight: 600;
+    font-size: clamp(.3rem, calc(.5vw + .5rem), .8rem);
+}
+
+.inputForm {
+    border: 1.5px solid var(--light-gray);
+    border-radius: 10px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    padding: 0 min(0.5rem, 8%);
+    transition: 0.2s ease-in-out;
+    background-color: var(--pure-white);
+}
+
+.input {
+    margin-left: 10px;
+    border-radius: 10px;
+    border: none;
+    width: 100%;
+    background-color: var(--pure-white);
+    font-size: clamp(.2rem, calc(.5vw + .5rem), .7rem);
+    pointer-events: auto;
+}
+
+.input:focus {
+    outline: none;
+}
+
+.inputForm:focus-within {
+    border: 1.5px solid var(--emerald-green);
+}
+
+.flex-row {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    justify-content: flex-end;
+}
+
+.flex-row>div>label {
+    font-size: 14px;
+    color: var(--charcoal-gray);
+    font-weight: 400;
+}
+
+.span {
+    font-size: 14px;
+    margin-left: 5px;
+    color: var(--emerald-green);
+    font-weight: 500;
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: clamp(.5rem, calc(.5vw + .5rem), 1rem);
+}
+
+.button-submit {
+    margin: 10px auto;
+    background-color: var(--charcoal-gray);
+    border: none;
+    color: var(--pure-white);
+    font-size: clamp(.4rem, calc(.5vw + .5rem), 1rem);
+    font-weight: 500;
+    border-radius: 10px;
+    height: 50px;
+    width: 90%;
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out;
+}
+
+.button-submit:hover {
+    background-color: var(--forest-green);
+}
+
+.p {
+    text-align: center;
+    color: var(--charcoal-gray);
+    margin: 5px 0;
+    font-size: clamp(0.3rem, calc(1vw + .5rem), 1rem);
+}
+
+.p a {
+    text-decoration: none;
+    color: var(--emerald-green);
+    font-size: clamp(.4rem, calc(1vw + .5rem), 1rem);
+}
+
+.btn {
+    margin-top: 10px;
+    width: 100%;
+    height: 50px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 500;
+    gap: 10px;
+    border: 1px solid var(--light-gray);
+    background-color: var(--pure-white);
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+}
+
+.btn:hover {
+    border: 1px solid var(--olive-green);
+    background-color: var(--sandy-brown);
+    color: var(--pure-white);
+}
+
+.flex-row .google img {
+    width: 2rem;
+}
+
+.form button span {
+    font-size: clamp(.3rem, calc(1vw + .5rem), 1rem);
+}
+
+@media (max-width: 590px) {
+    .form {
+        width: 50%;
+    }
+}
+
+@media (max-width: 330px) {
+    .form {
+        width: 65%;
+    }
+
+    .inputForm {
+        height: 33px;
+    }
+
+    .input {
+        margin-left: 5px;
+
+    }
+
+    .button-submit {
+        height: 35px;
+        width: 70%;
+    }
+}

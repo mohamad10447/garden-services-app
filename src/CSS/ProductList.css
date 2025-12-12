@@ -1,0 +1,9 @@
+.products {
+    width: 90%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    padding: min(1rem, 8%);
+}

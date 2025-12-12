@@ -1,0 +1,340 @@
+:root {
+    --forest-green: #228B22;
+    --olive-green: #6B8E23;
+    --emerald-green: #50C878;
+    --beige: #F5F5DC;
+    --sandy-brown: #F4A460;
+    --terracotta: #D2691E;
+    --sunflower-yellow: #FFD700;
+    --sky-blue: #87CEEB;
+    --soft-orange: #FFA07A;
+    --pure-white: #FFFFFF;
+    --light-gray: #D3D3D3;
+    --charcoal-gray: #333333;
+}
+
+header {
+    background: linear-gradient(90deg, var(--forest-green), var(--olive-green));
+    color: var(--pure-white);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.5rem 2rem;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+
+}
+
+header a {
+    color: var(--pure-white);
+}
+
+header .Logo {
+    color: var(--pure-white);
+    font-size: clamp(.5rem, calc(1vw + .7rem), 2rem);
+    width: fit-content;
+}
+
+header ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0;
+    margin: 0 auto;
+}
+
+header ul li {
+    margin: 0;
+    margin-left: 2rem;
+}
+
+header ul li a {
+    text-decoration: none;
+    font-size: clamp(.5rem, calc(.5vw + .5rem), 1rem);
+    transition: 0.3s ease-in-out;
+}
+
+header ul li a:hover {
+    color: var(--sunflower-yellow);
+}
+
+.menu-icon {
+    display: none;
+    cursor: pointer;
+
+}
+
+.icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.icon {
+    font-size: clamp(1rem, calc(1vw + 1rem), 1.5rem);
+    color: var(--pure-white);
+}
+
+.cartContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.cartContainer span {
+    position: absolute;
+    right: -0.6rem;
+    top: -1.5rem;
+    background: var(--sandy-brown);
+    padding: min(3rem, 23%);
+    border-radius: 20px;
+    color: var(--charcoal-gray);
+    font-size: clamp(.5rem, calc(1vw + .5rem), .9rem);
+}
+
+.cart-icon-container {
+    position: relative;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: var(--forest-green);
+    border-radius: 50%;
+    transition: background-color 0.3s ease;
+}
+
+.cart-icon-container:hover {
+    background-color: var(--olive-green);
+}
+
+.cart-icon {
+    color: var(--pure-white);
+    font-size: 20px;
+}
+
+.cart-counter {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background-color: var(--soft-orange);
+    color: var(--pure-white);
+    font-size: 12px;
+    font-weight: bold;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.loginRegisterContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: .5rem;
+    background: var(--emerald-green);
+    padding: min(1rem, 15%) 2rem;
+    border-radius: 0px 35px 0px 35px;
+}
+
+.loginRegisterContainer a {
+    text-decoration: none;
+    font-size: clamp(.5rem, calc(.5vw + .5rem), 1rem);
+    transition: .3s ease-in-out;
+}
+
+.loginRegisterContainer a:hover {
+    color: var(--sunflower-yellow);
+}
+
+.loginRegisterContainer .line {
+    font-size: clamp(.5rem, calc(1vw + .5rem), 1rem);
+}
+
+.active {
+    color: var(--sunflower-yellow);
+}
+
+.logout-button {
+    border: 0;
+    padding: 0.5rem 1rem;
+    border-radius: 10px;
+    background-color: var(--emerald-green);
+    color: var(--pure-white);
+    font-size: clamp(.5rem, calc(.5vw + .5rem), 1rem);
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 5px 8px;
+    }
+
+    header ul li {
+        margin-left: .7rem;
+    }
+
+    .icons {
+        gap: .3rem;
+    }
+
+    .loginRegisterContainer {
+        padding: min(1rem, 10%) 1rem;
+    }
+}
+
+@media (max-width: 545px) {
+
+    header ul {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 70px;
+        right: 20px;
+        width: 170px;
+        background-color: var(--forest-green);
+        padding: 0;
+    }
+
+    header ul.open {
+        display: flex;
+        background-color: var(--pure-white);
+        z-index: 1000;
+    }
+
+    header ul li {
+        margin: 1rem 0;
+        text-align: center;
+    }
+
+    header ul li a {
+        color: var(--forest-green);
+
+    }
+
+    .menu-icon {
+        display: flex;
+    }
+
+    .menu-icon.open {
+        opacity: 0;
+    }
+
+
+    .loginRegisterContainer {
+        gap: 4px;
+        margin-left: 1px;
+        padding: min(1rem, 10%) .5rem;
+        
+    }
+}
+/* Add these to your Header.css */
+.user-profile-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .profile-link {
+    display: flex;
+    align-items: center;
+  }
+  
+  .profile-picture {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+  
+  .user-icon {
+    font-size: 20px;
+    color: #333;
+  }
+  /* Add these styles to your existing Header.css */
+
+.user-profile-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+  
+  .orders-link {
+    position: relative;
+    color: #333;
+    display: flex;
+    align-items: center;
+    padding: 5px;
+    border-radius: 50%;
+    transition: background-color 0.3s;
+  }
+  
+  .orders-link:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+  }
+  
+  .orders-icon {
+    font-size: 20px;
+  }
+  
+  .orders-badge {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background-color: #4a6b57;
+    color: white;
+    border-radius: 50%;
+    width: 18px;
+    height: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: bold;
+  }
+  
+  .profile-link {
+    display: flex;
+    align-items: center;
+  }
+  
+  .profile-picture {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+  
+  .user-icon {
+    font-size: 20px;
+    color: #333;
+  }
+  
+
+  
+ 
+  
+  /* Responsive adjustments */
+  @media (max-width: 768px) {
+    .user-profile-container {
+      gap: 10px;
+    }
+    
+    .orders-icon, .user-icon {
+      font-size: 18px;
+    }
+    
+    .profile-picture {
+      width: 28px;
+      height: 28px;
+    }
+  }
+  
+  

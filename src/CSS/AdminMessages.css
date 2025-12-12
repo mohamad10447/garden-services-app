@@ -1,0 +1,98 @@
+:root {
+    --forest-green: #228B22;
+    --olive-green: #6B8E23;
+    --emerald-green: #50C878;
+
+    --beige: #F5F5DC;
+    --sandy-brown: #F4A460;
+    --terracotta: #D2691E;
+
+    --sunflower-yellow: #FFD700;
+    --sky-blue: #87CEEB;
+    --soft-orange: #FFA07A;
+
+    --pure-white: #FFFFFF;
+    --light-gray: #D3D3D3;
+    --charcoal-gray: #333333;
+}
+
+.admin-messages-container {
+    padding: min(1rem, 10%);
+    background-color: var(--beige);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 1200px;
+    margin: 20px auto;
+}
+
+.admin-messages-container h2 {
+    text-align: center;
+    color: var(--charcoal-gray);
+    margin-bottom: 20px;
+    font-size: clamp(1rem, calc(1vw + 1rem), 2rem);
+}
+
+.messages-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.message-card {
+    background-color: var(--pure-white);
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: min(1rem, 10%);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.message-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.message-header {
+    border-bottom: 1px solid var(--light-gray);
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+}
+
+.message-header h3 {
+    margin: 0;
+    color: var(--forest-green);
+    font-size: clamp(.5rem, calc(1vw + 1rem), 1.2rem);
+}
+
+.message-header p {
+    margin: 5px 0 0;
+    color: var(--charcoal-gray);
+    font-size: clamp(.4rem, calc(1vw + 1rem), 0.9rem);
+}
+
+.message-body {
+    color: var(--charcoal-gray);
+    font-size: clamp(.45rem, calc(.5vw + .5rem) ,0.95rem);
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.message-actions {
+    text-align: right;
+}
+
+button {
+    color: var(--pure-white);
+    border: none;
+    padding: min(.5rem, 10%) min(1rem, 10%);
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: clmap(.5rem, calc(1vw + 1rem),.9rem);
+    transition: background-color 0.3s ease;
+    background-color: var(--olive-green);
+}
+
+@media (max-width: 768px) {
+    .messages-grid {
+        grid-template-columns: 1fr;
+    }
+}

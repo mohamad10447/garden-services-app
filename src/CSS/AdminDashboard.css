@@ -1,0 +1,69 @@
+:root {
+    --forest-green: #228B22;
+    --olive-green: #6B8E23;
+    --emerald-green: #50C878;
+
+    --beige: #F5F5DC;
+    --sandy-brown: #F4A460;
+    --terracotta: #D2691E;
+
+    --sunflower-yellow: #FFD700;
+    --sky-blue: #87CEEB;
+    --soft-orange: #FFA07A;
+
+    --pure-white: #FFFFFF;
+    --light-gray: #D3D3D3;
+    --charcoal-gray: #333333;
+}
+
+.admin-dashboard {
+    padding: min(2rem, 10%);
+    background-color: var(--beige);
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+.admin-dashboard h1 {
+    color: var(--forest-green);
+    text-align: center;
+    margin-bottom: 1rem;
+    font-size: clamp(1rem, calc(2vw + 1rem), 2.5rem);
+}
+
+.admin-dashboard p {
+    color: var(--charcoal-gray);
+    text-align: center;
+    font-size: clamp(.5rem, calc(1vw + 1rem), 1.2rem);
+    margin-bottom: 2rem;
+}
+
+.admin-dashboard .links-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.admin-dashboard .links-container a {
+    text-decoration: none;
+    color: var(--pure-white);
+    background-color: var(--olive-green);
+    padding: 1rem 2rem;
+    border-radius: 8px;
+    font-size: clamp(.5rem, calc(1vw + .4rem), 1rem);
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    text-align: center;
+    min-width: 200px;
+}
+
+.admin-dashboard .links-container a:hover {
+    background-color: var(--emerald-green);
+    transform: translateY(-5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.admin-dashboard .links-container a:active {
+    transform: translateY(0);
+    box-shadow: none;
+}
